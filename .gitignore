@@ -1,3 +1,61 @@
-Since the only file change is the addition of `.gitignore` itself and there are no other file changes to analyze, there are no build artifacts, dependencies, or temporary files to ignore. The current .gitignore is empty and there are no relevant files to add to it based on the provided change list.
+```
+# Compiled and build artifacts
+*.pyc
+__pycache__/
+*.o
+*.obj
 
-(empty — output nothing)
+# Dependencies
+.venv/
+venv/
+node_modules/
+
+# Logs and temp files
+*.log
+*.tmp
+*.swp
+
+# Environment
+.env
+.env.local
+.env.*
+
+# Editors
+.vscode/
+.idea/
+
+# Coverage
+coverage/
+htmlcov/
+.coverage
+
+# Distribution / packaging
+dist/
+build/
+*.tar.gz
+*.zip
+
+# Python
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+pip-log.txt
+pip-delete-this-directory.txt
+.tox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.log
+.git/info/attributes
+.pytest_cache/
+.mypy_cache/
+
+# Web
+.DS_Store
+Thumbs.db
+```
